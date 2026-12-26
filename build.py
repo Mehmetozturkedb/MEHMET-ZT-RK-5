@@ -1,6 +1,5 @@
 import json
 import os
-import re
 import urllib.request
 from pathlib import Path
 
@@ -25,13 +24,6 @@ SOURCE_MANIFESTS = [
 
 TURKISH_ALPHABET = "0123456789aAbBcCçCdDeEfFgGğGhHıIiİjJkKlLmMnNoOöÖpPrRsSşStTuUüÜvVyYzZ"
 TURKISH_RANK = {ch: idx for idx, ch in enumerate(TURKISH_ALPHABET)}
-
-
-def parse_version(version_val) -> tuple:
-    if version_val is None:
-        return (0,)
-    parts = re.findall(r"\d+", str(version_val))
-    return tuple(int(p) for p in parts) if parts else (0,)
 
 
 def tr_sort_key(provider: dict):
@@ -60,41 +52,19 @@ def extract_providers(manifest_obj) -> list:
     return []
 
 
-def has_blocked_name(provider: dict) -> bool:
-    name = str(provider.get("name") or "").strip().lower()
-    return ("ani" in name) or ("anime" in name) or ("asya" in name)
-
-
 def main():
-    collected = []
-    seen_urls = set()
+    scrapers = []
 
     for url in SOURCE_MANIFESTS:
-        if url in seen_urls:
-            continue
-        seen_urls.add(url)
         try:
             items = extract_providers(fetch_json(url))
             print(f"[OK] {url} -> {len(items)}")
-            collected.extend(items)
+            scrapers.extend(items)
         except Exception as exc:
             print(f"[WARN] {url} -> {exc}")
 
-    # 2) Adında "ani", "anime" veya "asya" geçen sağlayıcıları ele
-    filtered = [p for p in collected if not has_blocked_name(p)]
-
-    # 1) Büyük/küçük harfe duyarlı aynı isimde tekilleştirme (en güncel sürüm)
-    by_exact_name = {}
-    for p in filtered:
-        name = str(p.get("name") or "").strip()
-        if not name:
-            continue
-        prev = by_exact_name.get(name)
-        if prev is None or parse_version(p.get("version")) > parse_version(prev.get("version")):
-            by_exact_name[name] = dict(p)
-
-    # 3) Alfabetik sıralama
-    scrapers = sorted(by_exact_name.values(), key=tr_sort_key)
+    # Sadece alfabetik sıralama (filtre ve tekilleştirme yok)
+    scrapers.sort(key=tr_sort_key)
 
     manifest = {
         "id": OUTPUT_ID,
