@@ -5529,14 +5529,14 @@
       "id": "liderfilm",
       "name": "LiderFilm",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.35",
+      "version": "1.0.36",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
         "tv"
       ],
       "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/liderfilm.js",
-      "enabled": true,
+      "enabled": false,
       "formats": [
         "m3u8"
       ],
