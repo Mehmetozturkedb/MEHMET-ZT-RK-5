@@ -5937,7 +5937,7 @@
     {
       "id": "soryn",
       "name": "NetMirror",
-      "version": "3.4.1",
+      "version": "3.4.3",
       "description": "NetMirror otp.php usertoken ile imzalı HLS master, film ve dizi. İmzasız isteklerde sunucunun döndürdüğü abuse videosu in=unknown kontrolüyle elenir.",
       "filename": "providers/soryn.js",
       "supportedTypes": [
