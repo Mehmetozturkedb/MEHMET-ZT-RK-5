@@ -1144,14 +1144,14 @@
       "id": "asyafanatikleri",
       "name": "AsyaFanatikleri",
       "description": "Türkçe altyazılı Kore ve Asya dizi ve film arşivi.",
-      "version": "1.0.36",
+      "version": "1.0.37",
       "author": "bigbull",
       "supportedTypes": [
         "tv",
         "movie"
       ],
       "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/asyafanatikleri.js",
-      "enabled": false,
+      "enabled": true,
       "formats": [
         "m3u8",
         "mp4"
@@ -1881,7 +1881,7 @@
       "id": "dizibaba",
       "name": "Dizibaba",
       "description": "Türkçe dublaj ve altyazılı film arşivi.",
-      "version": "1.0.33",
+      "version": "1.0.34",
       "author": "bigbull",
       "supportedTypes": [
         "movie"
@@ -2839,14 +2839,14 @@
       "id": "dizipal",
       "name": "DiziPal",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.66",
+      "version": "1.0.68",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
         "tv"
       ],
       "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/dizipal.js",
-      "enabled": false,
+      "enabled": true,
       "formats": [
         "m3u8"
       ],
@@ -2882,7 +2882,7 @@
       "id": "dizipalorijinal",
       "name": "DiziPal Orijinal",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.5",
+      "version": "1.0.6",
       "author": "bigbull",
       "supportedTypes": [
         "tv",
@@ -3330,7 +3330,7 @@
       "id": "dmax",
       "name": "DMAX",
       "description": "DMAX belgesel ve program arşivi.",
-      "version": "1.0.41",
+      "version": "1.0.42",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -3964,7 +3964,7 @@
       "id": "filmmodu",
       "name": "FilmModu",
       "description": "Türkçe dublaj ve altyazılı film arşivi.",
-      "version": "1.1.41",
+      "version": "1.1.42",
       "author": "bigbull",
       "supportedTypes": [
         "movie"
@@ -4326,14 +4326,14 @@
       "id": "hdfilmcehennemi",
       "name": "HDFilmCehennemi",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.65",
+      "version": "1.0.66",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
         "tv"
       ],
       "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/hdfilmcehennemi.js",
-      "enabled": false,
+      "enabled": true,
       "formats": [
         "m3u8"
       ],
@@ -5246,14 +5246,14 @@
       "id": "liderfilm",
       "name": "LiderFilm",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.37",
+      "version": "1.0.38",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
         "tv"
       ],
       "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/liderfilm.js",
-      "enabled": false,
+      "enabled": true,
       "formats": [
         "m3u8"
       ],
@@ -6850,7 +6850,7 @@
       "id": "superfilmizle",
       "name": "Superfilmizle",
       "description": "Türkçe dublaj ve altyazılı film, dizi ve anime arşivi.",
-      "version": "1.0.6",
+      "version": "1.0.7",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -6890,7 +6890,7 @@
       "id": "tlctr",
       "name": "TLC Türkiye",
       "description": "TLC belgesel ve program arşivi.",
-      "version": "1.0.40",
+      "version": "1.0.41",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -6929,7 +6929,7 @@
       "id": "trdiziizle",
       "name": "TrDiziIzle",
       "description": "Yerli dizi arşivi.",
-      "version": "1.0.33",
+      "version": "1.0.35",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
