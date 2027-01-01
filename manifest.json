@@ -729,7 +729,7 @@
       "id": "anizume",
       "name": "Anizume",
       "description": "Türkçe altyazılı anime ve anime filmleri arşivi.",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -1207,7 +1207,7 @@
       "id": "asyawatch",
       "name": "AsyaWatch",
       "description": "Türkçe altyazılı Kore ve Asya dizileri arşivi.",
-      "version": "1.0.33",
+      "version": "1.0.34",
       "author": "bigbull",
       "supportedTypes": [
         "tv",
@@ -1352,13 +1352,13 @@
       "id": "buzfilmizle3",
       "name": "BuzFilmizle3",
       "description": "Türkçe dublaj ve altyazılı film arşivi.",
-      "version": "1.0.35",
+      "version": "1.0.36",
       "author": "bigbull",
       "supportedTypes": [
         "movie"
       ],
       "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/buzfilmizle3.js",
-      "enabled": false,
+      "enabled": true,
       "formats": [
         "m3u8"
       ],
@@ -1513,7 +1513,7 @@
       "id": "daoban",
       "name": "Daoban",
       "description": "Türkçe yapım film ve diziler (Türkçe ses, Türkçe altyazı desteği).",
-      "version": "1.0.3",
+      "version": "1.0.4",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -2067,7 +2067,7 @@
       "id": "dizibak",
       "name": "DiziBak",
       "description": "Türkçe altyazılı yabancı dizi arşivi.",
-      "version": "1.0.17",
+      "version": "1.0.18",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -2562,7 +2562,7 @@
       "id": "dizilla",
       "name": "Dizilla",
       "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
-      "version": "1.0.56",
+      "version": "1.0.57",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -2860,7 +2860,7 @@
       "id": "dizipal",
       "name": "DiziPal",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.71",
+      "version": "1.0.72",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -3030,7 +3030,7 @@
       "id": "diziroll",
       "name": "DiziRoll",
       "description": "Türkçe dublaj ve altyazılı yabancı dizi arşivi.",
-      "version": "1.0.41",
+      "version": "1.0.42",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -3092,7 +3092,7 @@
       "id": "dizisol",
       "name": "DiziSol",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.35",
+      "version": "1.0.36",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -3396,7 +3396,7 @@
       "id": "dramadizilerim",
       "name": "DramaDizilerim",
       "description": "Türkçe dublaj ve altyazılı kısa dizi arşivi.",
-      "version": "1.0.38",
+      "version": "1.0.39",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -3436,7 +3436,7 @@
       "id": "dramahq",
       "name": "DramaHQ",
       "description": "Asya dizileri, anime ve film arşivi (doğrudan HLS/MP4, Türkçe altyazı destekli).",
-      "version": "1.0.9",
+      "version": "1.0.10",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -3655,7 +3655,7 @@
       "id": "filmizlech",
       "name": "FilmizleCH",
       "description": "Türkçe film, dizi ve anime arşivi.",
-      "version": "1.0.17",
+      "version": "1.0.18",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -3755,7 +3755,7 @@
       "id": "filmkafasi",
       "name": "FilmKafasi",
       "description": "Türkçe dublajlı film arşivi.",
-      "version": "1.0.7",
+      "version": "1.0.8",
       "author": "bigbull",
       "supportedTypes": [
         "movie"
@@ -5268,7 +5268,7 @@
       "id": "liderfilm",
       "name": "LiderFilm",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.40",
+      "version": "1.0.41",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
@@ -5369,7 +5369,7 @@
       "id": "minidiziizle",
       "name": "MiniDiziIzle",
       "description": "Türkçe dublaj ve altyazılı kısa dizi arşivi.",
-      "version": "1.0.39",
+      "version": "1.0.40",
       "author": "bigbull",
       "supportedTypes": [
         "tv"
@@ -7102,7 +7102,7 @@
       "id": "turkanimetv",
       "name": "TurkAnimeTV",
       "description": "Türkçe altyazılı anime arşivi.",
-      "version": "1.0.33",
+      "version": "1.0.34",
       "author": "bigbull",
       "supportedTypes": [
         "tv",
@@ -7851,13 +7851,13 @@
       "id": "zipfilmizle",
       "name": "ZipFilmizle",
       "description": "Türkçe dublaj ve altyazılı film arşivi.",
-      "version": "1.0.35",
+      "version": "1.0.36",
       "author": "bigbull",
       "supportedTypes": [
         "movie"
       ],
       "filename": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/master/nuvio/providers/zipfilmizle.js",
-      "enabled": false,
+      "enabled": true,
       "formats": [
         "m3u8"
       ],
