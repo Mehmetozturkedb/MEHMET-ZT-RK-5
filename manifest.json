@@ -2882,7 +2882,7 @@
       "id": "dizipal",
       "name": "DiziPal",
       "description": "Türkçe dublaj ve altyazılı film ve dizi arşivi.",
-      "version": "1.0.72",
+      "version": "1.0.73",
       "author": "bigbull",
       "supportedTypes": [
         "movie",
